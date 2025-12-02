@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>fruits</title>
+</head>
+<body>
+<p id="two"></p>
+</body>
+<script type="text/javascript">
+	
+	var fruits = ["Apple", "Orange" ,"Grapes" ,"Pineapple" ,"Watermelon"];
+	var i,len,text;
+	for(i=0 ,len = fruits.length, text = ""; i<len; i++)
+	{
+		text += fruits[i] + "<br>"; 
+	}
+	document.getElementById("two").innerHTML = text;
+</script>
+</html>

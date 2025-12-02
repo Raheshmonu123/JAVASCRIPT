@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<script>
+
+		let cars = ["maruthi", "benz"];
+		console.log(cars[1])
+
+
+		let person = {
+			name:"vijay",
+			age:10,
+			fullname: function(){
+				return this.name+" Thomas";
+			}
+		}
+
+		console.log(person.fullname())
+
+
+		let fullname = ()=>{
+			return "Hello World"
+		}
+
+		console.log(fullname())
+
+		function addNumbers(){
+			let a = 5;
+			if(true){
+				var b = 9;
+			}
+				console.log(b+a);
+		}
+
+		addNumbers();
+	</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<!-- <p id="para">helloooo</p> -->
+	<input type="" name="" id="para">
+	<div id="output">
+		
+	</div>
+	<button onclick="showAlert()">click me</button>
+	<script>
+		function showAlert(){
+			// let a = document.getElementById('para').innerHTML;
+			let a = document.getElementById('para').value;
+
+			a = a + "Helooooooooooo";
+
+			document.getElementById('output').innerHTML = a;
+			document.getElementById('output').style.color = "red";
+		}
+	</script>
+
+</body>
+</html>

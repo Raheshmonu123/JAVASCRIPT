@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<metxcharset="utf-8">
+	<metxname="viewport" content="width=device-width, initial-scale=1">
+	<title>Machinetest1</title>
+</head>
+<body>
+    <h1>CALCULATOR</h1>
+    <input id="num1" type="text" name="firstnumber" placeholder="Enter the first Number......">
+	<select id="operatordrop">
+    <option value="">--Choose an operator--</option>
+    <option value="Addition">Addition</option>
+    <option value="Subtraction">Subtraction</option>
+    <option value="Multiplication">Multiplication</option>
+    <option value="Division">Division</option>
+    </select>
+    <input id="num2" type="text" name="secondnumber" placeholder="Enter the second Number......">
+<button onclick="output()">=</button>
+<p id="demo"></p>
+
+<script>
+	// let num1=parseInt(prompt('enter the first number'));
+ 	// let num2=parseInt(prompt('enter the second number'));
+    
+
+
+function Addition(x, y) {
+    return x + y;
+}
+function Subtraction(x, y) {
+    return x- y;
+}
+function Multiplication(x, y) {
+    return x* y;
+}
+function Division(x, y) {
+    if (y===0)return "can't divide by zero"; 
+    return x/ y;
+}
+
+
+function output() {
+    let num1=parseInt(document.getElementById('num1').value)
+    let num2=parseInt(document.getElementById('num2').value)
+    let calc = document.getElementById("operatordrop").value;
+    let result = "";
+
+    if (isNaN(num1) || isNaN(num2)) {
+        result = "Please enter First and Second numbers......";
+    } else {
+        if (calc === "Addition") result = Addition(num1, num2);
+        else if (calc === "Subtraction") result = Subtraction(num1, num2);
+        else if (calc === "Multiplication") result = Multiplication(num1, num2);
+        else if (calc === "Division") result = Division(num1, num2);
+        // else result = "Invalid operation";
+    }
+
+    document.getElementById("demo").innerText = "The Calculated Result is : " + result;
+}
+
+</script>
+</body>
+</html>

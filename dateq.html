@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>dateq</title>
+</head>
+<body>
+	<button onclick="getBirthdaydetails(friend)">click</button>
+	<p id="demo"></p>
+<script>
+
+	var friend={
+		name:"John",
+		birthdate:"1999-07-05"
+	};
+	function getBirthdaydetails(friend) {
+		document.getElementById('demo').innerHTML =friend.name;
+	}
+</script>
+</body>
+</html>
